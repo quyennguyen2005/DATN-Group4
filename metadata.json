@@ -1,0 +1,5 @@
+{
+  "name": "HRM Pro - Hệ thống Quản lý Nhân sự",
+  "description": "Hệ thống quản lý nhân sự, chấm công, nghỉ phép và nhắn tin nội bộ toàn diện.",
+  "requestFramePermissions": ["geolocation"]
+}
